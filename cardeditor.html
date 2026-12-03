@@ -18,14 +18,16 @@
     <meta property="og:url" content="https://timoshamoscow.github.io/creativetools.github.io/cardeditor.html">
     <meta property="og:title" content="CardEditor Pro — онлайн-редактор карточек для новостей и подборок, экспорт PNG 1080×1080 | CreativeTools">
     <meta property="og:description" content="Онлайн-редактор карточек: шаблоны для новостей и подборок видео, настройка цветов, шрифтов и логотипа, перетаскивание картинок и экспорт готовой карточки в PNG 1080×1080.">
-    <meta property="og:image" content="https://timoshamoscow.github.io/creativetools.github.io/og-image.png">
+    <meta property="og:image" content="https://timoshamoscow.github.io/creativetools.github.io/og-image.jpg">
     <meta property="og:image:alt" content="CardEditor Pro — CreativeTools">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="CardEditor Pro — онлайн-редактор карточек для новостей и подборок, экспорт PNG 1080×1080 | CreativeTools">
     <meta name="twitter:description" content="Онлайн-редактор карточек: шаблоны для новостей и подборок видео, настройка цветов, шрифтов и логотипа, перетаскивание картинок и экспорт готовой карточки в PNG 1080×1080.">
-    <meta name="twitter:image" content="https://timoshamoscow.github.io/creativetools.github.io/og-image.png">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2367e8f9'/%3E%3Cstop offset='1' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='72' font-size='60' font-family='Arial, sans-serif' font-weight='900' text-anchor='middle' fill='white'%3E%E2%9A%99%3C/text%3E%3C/svg%3E">
-    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2367e8f9'/%3E%3Cstop offset='1' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='72' font-size='60' font-family='Arial, sans-serif' font-weight='900' text-anchor='middle' fill='white'%3E%E2%9A%99%3C/text%3E%3C/svg%3E">
+    <meta name="twitter:image" content="https://timoshamoscow.github.io/creativetools.github.io/og-image.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,7 +56,7 @@
       "publisher": {
         "@type": "Organization",
         "name": "TStudios",
-        "url": "https://timoshamoscow.github.io/tstudios/"
+        "url": "https://tstudios.roll3ogurec0.workers.dev/"
       }
     },
     {
@@ -154,6 +156,10 @@
                         <input id="bgColor" type="color" value="#0b132b">
                     </div>
                     <div class="form-group">
+                        <label class="form-label" for="cardColor">Цвет карточки</label>
+                        <input id="cardColor" type="color" value="#1e90ff">
+                    </div>
+                    <div class="form-group">
                         <label class="form-label" for="textColor">Цвет текста</label>
                         <input id="textColor" type="color" value="#ffffff">
                     </div>
@@ -193,11 +199,11 @@
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="t1_subTitle">Подзаголовок</label>
-                        <input id="t1_subTitle" type="text" value="КРАТКОЕ ПОЯСНЕНИЕ ИЛИ ИСТОЧНИК">
+                        <input id="t1_subTitle" type="text" value="ИНФОРМАЦИЯ ВЗЯТА ИЗ ОТКРЫТЫХ ИСТОЧНИКОВ" readonly>
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="t1_btnText">Текст кнопки</label>
-                        <input id="t1_btnText" type="text" value="ПОДРОБНЕЕ">
+                        <input id="t1_btnText" type="text" value="НОВОСТИ" readonly>
                     </div>
                     <div class="form-group">
                         <label class="form-label">Левая / единственная картинка</label>
@@ -343,6 +349,9 @@
             </div>
         </section>
 
+        <!-- ============ АВТОРСТВО ============ -->
+        <p class="ct-credit">Официальный сайт TStudios: <a href="https://tstudios.roll3ogurec0.workers.dev/" target="_blank" rel="noopener">tstudios.roll3ogurec0.workers.dev</a> · Дизайн и разработка: <span>TStudios</span></p>
+
         <!-- ============ FOOTER CREATIVETOOLS ============ -->
         <footer class="ct-footer">
             <div class="ct-footer-inner">
@@ -350,7 +359,7 @@
                     <a class="ct-footer-mark" href="index.html" aria-label="CreativeTools — на главную"><i class="fas fa-tools"></i></a>
                     <div class="ct-footer-text">
                         <a class="ct-footer-name" href="https://timoshamoscow.github.io/creativetools.github.io/" target="_blank" rel="noopener">CreativeTools</a>
-                        <p>Экосистема онлайн-инструментов. Разработано <a href="https://timoshamoscow.github.io/tstudios/" target="_blank" rel="noopener">TStudios</a></p>
+                        <p>Экосистема онлайн-инструментов. Разработано <a href="https://tstudios.roll3ogurec0.workers.dev/" target="_blank" rel="noopener">TStudios</a></p>
                     </div>
                 </div>
                 <a class="ct-footer-home" href="index.html"><i class="fas fa-arrow-left"></i> На главную</a>
@@ -367,8 +376,12 @@
   const images = Object.fromEntries(imageKeys.map(k => [k, null]));
   const positions = Object.fromEntries(imageKeys.map(k => [k, {x:0,y:0}]));
   let currentTemplate = 'template1', drag = null, hitAreas = [];
+  const T1_SUBTITLE = 'ИНФОРМАЦИЯ ВЗЯТА ИЗ ОТКРЫТЫХ ИСТОЧНИКОВ';
+  const T1_BUTTON_TEXT = 'НОВОСТИ';
+  $('t1_subTitle').value = T1_SUBTITLE;
+  $('t1_btnText').value = T1_BUTTON_TEXT;
 
-  const fields = ['templateSelect','bgColor','textColor','fontFamily','brandName',
+  const fields = ['templateSelect','bgColor','cardColor','textColor','fontFamily','brandName',
     't1_imgCount','t1_mainTitle','t1_subTitle','t1_btnText',
     't2_imgCount','t2_date','t2_mainTitle','t2_subTitle',
     't2_text1','t2_text2','t2_text3','t2_text4'];
@@ -420,7 +433,7 @@
   }
   function drawTemplate1() {
     ctx.fillStyle=val('bgColor'); ctx.fillRect(0,0,1080,1080);
-    ctx.fillStyle='#1e90ff'; roundedPath(80,100,920,880,40); ctx.fill();
+    ctx.fillStyle=val('cardColor'); roundedPath(80,100,920,880,40); ctx.fill();
     const count=Number(val('t1_imgCount'));
     if(count===1) drawImageFrame('t1_left',120,140,840,450,20);
     else {
@@ -428,21 +441,23 @@
       drawImageFrame('t1_right',560,140,400,450,20);
     }
     wrapText(val('t1_mainTitle'),120,700,840,55,48);
-    drawText(val('t1_subTitle'),120,860,20,'#c7dcff');
-    ctx.fillStyle='#5bc0be'; roundedPath(120,890,220,50,25); ctx.fill();
-    drawText(val('t1_btnText'),230,923,24,'#0b132b','center');
+    drawText(T1_SUBTITLE,120,860,20,'#c7dcff');
+    ctx.fillStyle='#5bc0be'; ctx.font=font(24); const btnText=T1_BUTTON_TEXT;
+    const btnW=Math.max(220,Math.ceil(ctx.measureText(btnText).width)+70);
+    roundedPath(120,890,btnW,50,25); ctx.fill();
+    drawText(btnText,120+btnW/2,923,24,'#0b132b','center');
     drawLogo((1080-150)/2,30,50);
     drawText(brand(),80,1030,24,val('textColor'));
     drawText(brand()+' 2',1000,1030,24,val('textColor'),'right');
   }
   function drawTemplate2() {
-    const bg=val('bgColor'), gradient=ctx.createLinearGradient(0,0,0,1080);
-    gradient.addColorStop(0,'#2a7db8'); gradient.addColorStop(.4,'#2a7db8'); gradient.addColorStop(.4,bg); gradient.addColorStop(1,bg);
+    const bg=val('bgColor'), cardColor=val('cardColor'), gradient=ctx.createLinearGradient(0,0,0,1080);
+    gradient.addColorStop(0,cardColor); gradient.addColorStop(.4,cardColor); gradient.addColorStop(.4,bg); gradient.addColorStop(1,bg);
     ctx.fillStyle=gradient; ctx.fillRect(0,0,1080,1080);
     drawLogo(80,50,40); drawText(brand(),130,80,30);
     drawText(brand()+' 2',980,80,24,val('textColor'),'right');
     ctx.fillStyle=val('textColor'); roundedPath(990,55,40,28,6); ctx.fill();
-    ctx.fillStyle='#2a7db8'; ctx.beginPath(); ctx.moveTo(1005,62); ctx.lineTo(1005,76); ctx.lineTo(1018,69); ctx.fill();
+    ctx.fillStyle=cardColor; ctx.beginPath(); ctx.moveTo(1005,62); ctx.lineTo(1005,76); ctx.lineTo(1018,69); ctx.fill();
     ctx.strokeStyle=val('textColor'); ctx.lineWidth=4; ctx.beginPath(); ctx.moveTo(80,130); ctx.lineTo(1000,130); ctx.stroke();
     drawText(val('t2_date'),80,180,18,'#c7dcff');
     wrapText(val('t2_mainTitle'),80,230,900,50,42);
@@ -545,6 +560,7 @@
   }
   function applySnapshot(data) {
     fields.forEach(id=>{if(data[id]!==undefined) $(id).value=data[id];});
+    $('t1_subTitle').value=T1_SUBTITLE; $('t1_btnText').value=T1_BUTTON_TEXT;
     imageKeys.forEach(k=>{images[k]=null; if(data.images&&data.images[k]) { const img=new Image(); img.onload=()=>draw(); img.src=data.images[k]; images[k]=img; }});
     if(data.positions) imageKeys.forEach(k=>{if(data.positions[k]) positions[k]=data.positions[k];});
     updateTemplateUI();
